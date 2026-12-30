@@ -786,7 +786,7 @@ small {
     padding: 2rem;
   }
 
-  .project:has(> a) {
+  .project:has(> a, > img) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
