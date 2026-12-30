@@ -13,6 +13,7 @@ Full stack web developer and Magna Cum Laude Computer Science graduate from East
 
 ## Key Projects
 
+- **Eastern Admissions Pages:** Campus tours, group tours and STEP/CAP pages for Eastern Connecticut State University, built in Slate.
 - **AB EcoPark:** Petition website built with Next.js and Supabase to collect signatures for a carbon-negative recycling facility.
 - **Jobspank:** Free job application tracker and one-click browser extension for entry-level job seekers.
 

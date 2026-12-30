@@ -538,6 +538,17 @@ small {
   font-weight: 700;
 }
 
+.project-shots {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+
 .project .link {
   flex-shrink: 0;
   text-decoration: underline;
@@ -772,7 +783,7 @@ small {
     padding: 2rem;
   }
 
-  .project:has(> a) {
+  .project:has(> a, > .project-shots) {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
