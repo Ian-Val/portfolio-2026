@@ -1,6 +1,6 @@
 # Ian Valeta's Portfolio
 
-**Live Site:** [www.ian-val.com](https://www.ian-val.com)
+**Live Site:** [portfolio-2026-sooty-seven.vercel.app](https://portfolio-2026-sooty-seven.vercel.app)
 
 ## About Me
 
@@ -9,12 +9,13 @@ Full stack web developer and Magna Cum Laude Computer Science graduate from East
 ## Tech Stack
 
 - **Frontend:** Plain HTML and CSS, no framework, no build step, no JavaScript
-- **Deployment:** Vercel (static files from `public/`), GoDaddy
+- **Deployment:** Vercel (static files from `public/`)
 
 ## Key Projects
 
 - **AB EcoPark:** Petition website built with Next.js and Supabase to collect signatures for a carbon-negative recycling facility.
 - **Jobspank:** Free job application tracker and one-click browser extension for entry-level job seekers.
+- **Eastern Admissions Pages:** Campus tours, group tours and STEP/CAP pages redesigned for Eastern Connecticut State University in Slate.
 
 ## Editing Content
 

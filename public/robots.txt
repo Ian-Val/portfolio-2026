@@ -1,5 +1,5 @@
 User-Agent: *
 Allow: /
 
-Host: https://www.ian-val.com
-Sitemap: https://www.ian-val.com/sitemap.xml
+Host: https://portfolio-2026-sooty-seven.vercel.app
+Sitemap: https://portfolio-2026-sooty-seven.vercel.app/sitemap.xml
