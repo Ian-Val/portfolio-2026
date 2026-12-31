@@ -32,7 +32,6 @@ Security headers (CSP, clickjacking protection, etc.) and caching live in `verce
 
 ## Contact
 
-- **Email:** [valeta.iac@gmail.com](mailto:valeta.iac@gmail.com)
 - **LinkedIn:** [linkedin.com/in/ianvaleta/](https://www.linkedin.com/in/ianvaleta/)
 - **GitHub:** [github.com/ian-val](https://github.com/ian-val)
 
