@@ -455,7 +455,7 @@ small {
 }
 
 /* ==========================================================================
-   What I'm Building (studystate.us)
+   What I'm Building (featured project)
    ========================================================================== */
 .feature {
   gap: 1.5rem;
@@ -538,7 +538,8 @@ small {
   font-weight: 700;
 }
 
-.project .link {
+.project .link,
+.feature .link {
   flex-shrink: 0;
   text-decoration: underline;
 }
