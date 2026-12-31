@@ -1,5 +1,5 @@
 // Checks the static site before it ships: every local link, image, stylesheet and icon in
-// public/*.html and the manifest points at a file that exists.
+// public/**/*.html and the manifest points at a file that exists.
 // Usage: node scripts/check-site.mjs   (exit code 1 on problems)
 import fs from "node:fs";
 import path from "node:path";
@@ -14,7 +14,7 @@ const exists = (p) => {
   return [f, f + ".html", path.join(f, "index.html")].some((x) => fs.existsSync(x) && fs.statSync(x).isFile());
 };
 
-for (const file of fs.readdirSync(root).filter((f) => f.endsWith(".html"))) {
+for (const file of fs.readdirSync(root, { recursive: true }).map(String).filter((f) => f.endsWith(".html"))) {
   const html = fs.readFileSync(path.join(root, file), "utf8");
   for (const m of html.matchAll(/\s(?:href|src|srcset)="([^"]+)"/g)) {
     for (const url of m[1].split(",").map((s) => s.trim().split(/\s+/)[0])) {
